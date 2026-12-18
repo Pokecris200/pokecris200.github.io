@@ -21,6 +21,11 @@ export const Navbar: React.FC = () => {
     { label: t('nav.about'), href: '#sobre-mi' },
   ];
 
+  const cvUrls: Record<'es' | 'en', string> = {
+    es: 'https://drive.google.com/file/d/1uDTg35DQYNwT6dUt8kyH6QblB97FmqOA/view?usp=sharing',
+    en: 'https://drive.google.com/file/d/1DTLRkpLhM8Ua92Cic9meLfe0dxUHBnOr/view?usp=sharing',
+  };
+
   return (
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
@@ -61,7 +66,7 @@ export const Navbar: React.FC = () => {
           {/* CV & Language */}
           <div className="flex items-center gap-3">
             <a
-              href="https://drive.google.com/file/d/1HNvP9TJ4lcx023m4iY0MdPBZWth4ABP3/view?usp=sharing"
+              href={cvUrls[lang]}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-medium text-[#edf5f5] bg-[#102b40] border border-[#25465b] hover:border-[#34a0a4] hover:bg-[#184e77]/40 transition-all cursor-pointer"
@@ -119,7 +124,7 @@ export const Navbar: React.FC = () => {
           </ul>
           <div className="pt-2 flex items-center gap-3">
             <a
-              href="https://drive.google.com/file/d/1HNvP9TJ4lcx023m4iY0MdPBZWth4ABP3/view?usp=sharing"
+              href={cvUrls[lang]}
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => setMobileMenuOpen(false)}
