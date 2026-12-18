@@ -18,6 +18,26 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    id: 'rextos',
+    title: 'Rextos',
+    category: 'aprendizaje',
+    categoryLabel: { es: 'Demo · Bootcamp', en: 'Demo · Bootcamp' },
+    tagline: { es: 'PROYECTO FINAL / DEMO 3D', en: 'FINAL PROJECT / 3D DEMO' },
+    description: {
+      es: 'Demo jugable desarrollada como proyecto final de Bootcamp, donde participé como Project Manager y Game Designer. Aventura 3D de sigilo y exploración en un museo viviente: despierta sin cuerpo, congélate para pasar desapercibido y recupera tus huesos para escapar.',
+      en: 'Playable demo developed as a Bootcamp final project, where I served as Project Manager and Game Designer. A 3D stealth and exploration adventure in a living museum: awaken bodiless, freeze in place to avoid detection, and recover your bones to escape.'
+    },
+    challenge: {
+      es: 'Integración de una arquitectura modular en arte y código dentro de niveles completamente funcionales y jugables: se estructuraron prefabs, sistemas desacoplados y mecánicas reutilizables para ensamblar múltiples salas y progresión de niveles de forma escalable.',
+      en: 'Integrating a modular art and code architecture into fully functional, playable levels: structured reusable prefabs, decoupled systems, and interactive mechanics to assemble multi-room stages and level progression in a scalable pipeline.'
+    },
+    technologies: ['Unity 3D', 'C#', 'Demo', 'Modular Architecture', 'Level Integration', 'Game Design', 'PM'],
+    itchUrl: 'https://pokecris200.itch.io/rextosgame',
+    isPending: false,
+    imageUrl: './projects/rextos.png',
+    accentColor: '#1b5e66'
+  },
+  {
     id: 'el-silbido-del-mohan',
     title: 'El Silbido del Mohán',
     category: 'game-jams',
